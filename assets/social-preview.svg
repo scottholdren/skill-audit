@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <rect width="1280" height="640" fill="#0B0F17"/>
+
+  <text x="80" y="180" font-family="Menlo, monospace" font-size="88" font-weight="700" fill="#F5F7FA">/skill-audit</text>
+
+  <text x="80" y="236" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#94A3B8">Find conflicts in your Claude Code skills.</text>
+
+  <rect x="80" y="316" width="1120" height="232" rx="14" fill="#111827" stroke="#1F2937" stroke-width="1"/>
+
+  <text x="112" y="362" font-family="Menlo, monospace" font-size="13" font-weight="700" fill="#64748B">A U D I T   R E P O R T</text>
+
+  <text x="112" y="404" font-family="Menlo, monospace" font-size="22" font-weight="700" fill="#F5F7FA">Found 81 skills   27 auto-run   54 explicit-call</text>
+
+  <text x="112" y="456" font-family="Menlo, monospace" font-size="19" fill="#F59E0B">!  gstack-investigate + gstack-codex</text>
+  <text x="112" y="482" font-family="Menlo, monospace" font-size="18" fill="#64748B">   both fire on "debug this" — investigate wins (auto)</text>
+
+  <text x="112" y="522" font-family="Menlo, monospace" font-size="19" fill="#F59E0B">!  qa / qa-only   trigger collision on "QA this site"</text>
+
+  <text x="80" y="600" font-family="Menlo, monospace" font-size="18" fill="#475569">github.com/scottholdren/skill-audit</text>
+</svg>
